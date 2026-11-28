@@ -1,0 +1,20 @@
+{
+  "id": "content-calendar",
+  "name": "Editorial Calendar",
+  "description": "Workspace-scoped Markdown editorial calendar and asset previewer shared by humans and AI agents.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/calendar.png",
+    "assets/detail.png",
+    "assets/guide.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.16.2"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "内容排期日历",
+      "description": "按工作区独立绑定 Markdown 排期表与交付目录的内容日历，支持与 AI Agent 协同维护排期、拖拽改期及文案图片预览。"
+    }
+  }
+}
